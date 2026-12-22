@@ -1,19 +1,4 @@
-<p align="center">
-	<img width="500" height="150" alt="doppler_banner_shadow" src="https://github.com/user-attachments/assets/19afba8f-724e-4949-8712-0483459fd716" />
-</p>
-
-## Doppler Shift, a [Science Fantasy](https://en.wikipedia.org/wiki/Science_fantasy) fork of [/tg/station](https://github.com/tgstation/tgstation) for SS13 
-
-[![resentment](.github/images/badges/built-with-resentment.svg)](.github/images/comics/131-bug-free.png) [![technical debt](.github/images/badges/contains-technical-debt.svg)](.github/images/comics/106-tech-debt-modified.png) [![forinfinityandbyond](.github/images/badges/made-in-byond.gif)](https://www.reddit.com/r/SS13/comments/5oplxp/what_is_the_main_problem_with_byond_as_an_engine/dclbu1a)
-
-| Website                   | Link                                           |
-|---------------------------|------------------------------------------------|
-| Website                   | [https://dopplershift13.com](https://dopplershift13.com)          |
-| Discord										| [discord.gg/doppler](discord.gg/doppler)			|
-| Wiki                      | [https://wiki.dopplershift13.com/](https://wiki.dopplershift13.com/)   |
-
-
-This is the codebase forked from the [/tg/station](https://github.com/tgstation/tgstation) flavoured fork of SpaceStation 13.
+## DioptraStation, a Voices of the Void inspired fork of [/tg/station](https://github.com/tgstation/tgstation) and [Doppler Shift](https://github.com/DopplerShift13/DopplerShift) for SS13 
 
 ## Compiling Locally
 
