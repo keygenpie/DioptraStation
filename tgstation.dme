@@ -8269,4 +8269,5 @@
 #include "modular_doppler\z_lore_rename\pa_4ca.dm"
 #include "modular_doppler\z_lore_rename\syndicate_removal.dm"
 #include "modular_dioptra\species_lore\physiology.dm"
+#include "modular_dioptra\ichor_rebrand\ichor_rebrand.dm"
 // END_INCLUDE
